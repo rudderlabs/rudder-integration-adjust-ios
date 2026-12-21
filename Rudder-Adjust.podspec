@@ -1,10 +1,8 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 2.3.0). New releases ship via Swift Package Manager only.
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Adjust'
-  s.version          = package['version']
+  s.version          = '2.3.0'
   s.summary          = 'Privacy and Security focused Segment-alternative. Adjust Native SDK integration support.'
 
   s.description      = <<-DESC
